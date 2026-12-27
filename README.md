@@ -43,9 +43,9 @@ Cloud infrastructure, CI/CD, monitoring, and controlled releases - from first de
 ## Activity
 
 <div align="center">
-  <img height="165" alt="GitHub contribution statistics" src="assets/stats.svg?v=20261226" />
+  <img height="165" alt="GitHub contribution statistics" src="assets/stats.svg?v=20261227" />
   &nbsp;&nbsp;
-  <img height="165" alt="GitHub contribution streak" src="assets/streak.svg?v=20261226" />
+  <img height="165" alt="GitHub contribution streak" src="assets/streak.svg?v=20261227" />
 </div>
 
 <p align="center"><sub>A snapshot of public and anonymized private contribution activity.</sub></p>
